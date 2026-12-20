@@ -87,7 +87,7 @@
     "check:consumer-types": "bash scripts/check-consumer-types.sh",
     "lint": "eslint ."
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.2",
     "@deepseek-ai/dsh-agent": "^0.1.5-rc.1",
